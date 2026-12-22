@@ -450,8 +450,11 @@ a { color: inherit; }
   .hero {
     min-height: unset; padding: 46px 18px 36px;
   }
-  .hero-rings { mask-image: linear-gradient(#000 0%, rgb(0 0 0 / .7) 50%, transparent 98%); }
-  .hero-rings svg { width: 151%; height: calc((100% - var(--site-header-height)) * 1.01); margin-inline-start: -25.5%; }
+  .hero-rings { mask-image: linear-gradient(#000 calc(var(--site-header-height) + 26vw), transparent calc(var(--site-header-height) + 61vw)); }
+  .hero-rings .ring-inner,.hero-rings .ring-outer,.hero-rings .ring-dash {stroke-width:3.5}
+  .hero-rings .ring-dot {stroke-width:12}
+  .hero-rings .ring-inner-glint,.hero-rings .ring-outer-glint {stroke-width:20}
+  .hero-rings svg { width: 120%; height: 47.5vw; margin-inline-start: -10.44%; top: calc(var(--site-header-height) + 9vw); }
   .hero h1 {
     font-size: clamp(45px, 11.9vw, 85px); line-height: 1.02;
     margin: 0 auto; max-width: 11ch;
